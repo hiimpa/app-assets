@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="iconShape">
+      <rect width="1024" height="1024" rx="230"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="230" fill="#1B4332"/>
+
+  <g clip-path="url(#iconShape)">
+
+    <!-- Subtle ground base -->
+    <ellipse cx="512" cy="920" rx="520" ry="180" fill="#0D2B1F"/>
+
+    <!-- Tree trunk -->
+    <rect x="476" y="600" width="72" height="200" rx="12" fill="#52B788"/>
+
+    <!-- Tree crown - back layer (darker) -->
+    <polygon points="512,130 240,530 390,530 210,720 430,720" fill="#40916C"/>
+    <polygon points="512,130 784,530 634,530 814,720 594,720" fill="#40916C"/>
+
+    <!-- Tree crown - main layer -->
+    <polygon points="512,130 784,720 240,720" fill="#52B788"/>
+
+    <!-- Tree crown - highlight layer -->
+    <polygon points="512,160 630,480 394,480" fill="#74C69D" opacity="0.6"/>
+
+    <!-- Coin left -->
+    <circle cx="270" cy="800" r="90" fill="#F4A261" stroke="#E07B39" stroke-width="8"/>
+    <circle cx="270" cy="800" r="62" fill="#F9B47A" stroke="#E07B39" stroke-width="4"/>
+    <text x="270" y="826" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="72" font-weight="700" fill="#7B3F00">$</text>
+
+    <!-- Coin right -->
+    <circle cx="754" cy="800" r="90" fill="#F4A261" stroke="#E07B39" stroke-width="8"/>
+    <circle cx="754" cy="800" r="62" fill="#F9B47A" stroke="#E07B39" stroke-width="4"/>
+    <text x="754" y="826" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="72" font-weight="700" fill="#7B3F00">$</text>
+
+    <!-- Coin small top left -->
+    <circle cx="148" cy="580" r="58" fill="#F4A261" stroke="#E07B39" stroke-width="6"/>
+    <circle cx="148" cy="580" r="40" fill="#F9B47A" stroke="#E07B39" stroke-width="3"/>
+    <text x="148" y="598" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="700" fill="#7B3F00">$</text>
+
+    <!-- Coin small top right -->
+    <circle cx="876" cy="580" r="58" fill="#F4A261" stroke="#E07B39" stroke-width="6"/>
+    <circle cx="876" cy="580" r="40" fill="#F9B47A" stroke="#E07B39" stroke-width="3"/>
+    <text x="876" y="598" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="700" fill="#7B3F00">$</text>
+
+    <!-- Sparkle stars -->
+    <polygon points="160,220 172,248 202,248 178,264 188,292 160,274 132,292 142,264 118,248 148,248" fill="#F4A261" opacity="0.8"/>
+    <polygon points="864,200 873,224 898,224 878,237 886,260 864,246 842,260 850,237 830,224 855,224" fill="#F4A261" opacity="0.8"/>
+    <polygon points="512,870 518,888 538,888 522,898 528,918 512,907 496,918 502,898 486,888 506,888" fill="#74C69D" opacity="0.6"/>
+
+    <!-- Subtle leaf dots -->
+    <circle cx="330" cy="350" r="18" fill="#95D5B2" opacity="0.5"/>
+    <circle cx="694" cy="330" r="14" fill="#95D5B2" opacity="0.5"/>
+    <circle cx="390" cy="260" r="10" fill="#95D5B2" opacity="0.4"/>
+    <circle cx="640" cy="270" r="12" fill="#95D5B2" opacity="0.4"/>
+
+  </g>
+
+  <!-- Icon border -->
+  <rect width="1024" height="1024" rx="230" fill="none" stroke="#2D6A4F" stroke-width="8" opacity="0.6"/>
+</svg>
